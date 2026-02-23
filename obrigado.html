@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <script>
+        window.pixelId = "6998bd1d762efbb81ed5f5d3";
+        var a = document.createElement("script");
+        a.setAttribute("async", "");
+        a.setAttribute("defer", "");
+        a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
+        document.head.appendChild(a);
+    </script>
+    <script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-subids async defer></script>
+    <script src="js/utm-preserve.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <title>Crachá Digital - Shopee Entregador</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box
+        }
+
+        body {
+            font-family: system-ui;
+            background: #f5f5f5
+        }
+
+        .banner {
+            background: linear-gradient(90deg, #ee4d2d, #ff6633);
+            padding: 16px 20px;
+            color: #fff
+        }
+
+        .main-content {
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center
+        }
+
+        .success-banner {
+            background: linear-gradient(135deg, #ee4d2d, #ff6633);
+            padding: 24px;
+            border-radius: 16px 16px 0 0;
+            color: #fff;
+            text-align: center;
+            max-width: 400px;
+            width: 100%
+        }
+
+        .badge-card {
+            background: #fff;
+            max-width: 400px;
+            width: 100%;
+            border-radius: 0 0 16px 16px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, .1)
+        }
+
+        .badge-header {
+            background: linear-gradient(135deg, #d32f2f, #ee4d2d);
+            padding: 16px;
+            color: #fff;
+            text-align: center
+        }
+
+        .badge-content {
+            padding: 24px
+        }
+
+        .photo-circle {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 4px solid #ee4d2d;
+            margin: 0 auto 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            background: #f5f5f5
+        }
+
+        .photo-circle img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover
+        }
+
+        .driver-name {
+            text-align: center;
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 20px
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px
+        }
+
+        .info-item {
+            border-bottom: 1px solid #eee;
+            padding-bottom: 8px
+        }
+
+        .info-label {
+            font-size: 12px;
+            color: #888
+        }
+
+        .info-value {
+            font-size: 14px;
+            font-weight: 500
+        }
+
+        .info-full {
+            grid-column: span 2
+        }
+
+        .id-badge {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin: 16px
+        }
+
+        .id-tag {
+            background: #fff5f5;
+            border: 1px solid #ffcdd2;
+            border-radius: 20px;
+            padding: 8px 16px
+        }
+
+        .buttons-container {
+            max-width: 400px;
+            width: 100%;
+            margin-top: 24px
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            border-radius: 8px;
+            font-size: 16px;
+            margin-bottom: 12px;
+            cursor: pointer
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #ee4d2d, #ff6633);
+            color: #fff;
+            border: none
+        }
+
+        .btn-secondary {
+            background: #fff;
+            border: 1px solid #ddd
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="banner">
+        <h1>Cadastro Completo</h1>
+    </div>
+
+    <main class="main-content">
+
+        <div class="success-banner">
+            <h2>Cadastro Completo!</h2>
+            <p>Bem-vindo ao time Shopee</p>
+        </div>
+
+        <div class="badge-card">
+            <div class="badge-header">
+                <h3>Crachá Digital</h3>
+                <p>Entregador Parceiro</p>
+            </div>
+
+            <div class="badge-content">
+                <div class="photo-circle">
+                    <img id="fotoSelfie">
+                    <span id="semFoto">Sem foto</span>
+                </div>
+
+                <h4 class="driver-name" id="nomeMotorista">—</h4>
+
+                <div class="info-grid">
+                    <div class="info-item">
+                        <div class="info-label">Cidade</div>
+                        <div class="info-value" id="cidadeEstado">—</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Veículo</div>
+                        <div class="info-value" id="veiculo">—</div>
+                    </div>
+                    <div class="info-item info-full">
+                        <div class="info-label">Método de Pagamento</div>
+                        <div class="info-value">Cartão Salário Shopee</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="id-badge">
+                <span class="id-tag" id="idShopee">ID: —</span>
+                <div>👤</div>
+            </div>
+        </div>
+
+        <div class="buttons-container">
+            <button class="btn-primary">📚 Iniciar Treinamentos</button>
+
+        </div>
+
+    </main>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+
+            // 🔹 DADOS DO USUÁRIO (nome, cpf, etc)
+            const usuario = JSON.parse(localStorage.getItem("dadosUsuario") || "{}");
+
+            // 🔹 DADOS DO CEP
+            const cep = JSON.parse(localStorage.getItem("cepDados") || "{}");
+
+            // 🔹 SELFIE
+            const selfie = sessionStorage.getItem("selfieImage");
+
+            /* ---------- FOTO ---------- */
+            if (selfie) {
+                const img = document.getElementById("fotoSelfie");
+                img.src = selfie;
+                img.style.display = "block";
+                document.getElementById("semFoto").style.display = "none";
+            }
+
+            /* ---------- NOME ---------- */
+            document.getElementById("nomeMotorista").innerText =
+                usuario.nome || "Nome não encontrado";
+
+            /* ---------- CIDADE / ESTADO ---------- */
+            if (cep.cidade && cep.estado) {
+                document.getElementById("cidadeEstado").innerText =
+                    `${cep.cidade}/${cep.estado}`;
+            } else {
+                document.getElementById("cidadeEstado").innerText = "Não informado";
+            }
+
+            /* ---------- VEÍCULO ---------- */
+            // Se você ainda NÃO salva veículo, mostramos padrão
+            document.getElementById("veiculo").innerText =
+                usuario.veiculo || "Moto";
+
+            /* ---------- ID ---------- */
+            function gerarId() {
+                return "SHP" + Math.floor(10000000 + Math.random() * 90000000);
+            }
+            document.getElementById("idShopee").innerText =
+                "ID: " + gerarId();
+
+        });
+    </script>
+
+    <script>
+        document.addEventListener('gesturestart', function (e) {
+            e.preventDefault();
+        });
+    </script>
+
+
+    <script>
+        document.addEventListener('touchmove', function (e) {
+            if (e.scale && e.scale !== 1) {
+                e.preventDefault();
+            }
+        }, { passive: false });
+    </script>
+
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+            event: "Purchase",
+            ecommerce: {
+                currency: "BRL",
+                value: 64.75
+            }
+        });
+
+        console.log("UTMIFY | Purchase disparado");
+    </script>
+
+</body>
+
+</html>

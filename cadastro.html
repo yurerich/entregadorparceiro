@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<!-- Mirrored from cadastroshopee.lovable.app/cadastro.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 21 Dec 2025 04:40:27 GMT -->
+<!-- Added by HTTrack -->
+<meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+
+<head>
+
+  <script>
+    window.pixelId = "6998bd1d762efbb81ed5f5d3";
+    var a = document.createElement("script");
+    a.setAttribute("async", "");
+    a.setAttribute("defer", "");
+    a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
+    document.head.appendChild(a);
+  </script>
+  <script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-subids async defer></script>
+  <script src="js/utm-preserve.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+  <title>Cadastro Entregador Shopee</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f5f5f5;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    .header {
+      background: linear-gradient(135deg, #ee4d2d 0%, #ff6b35 100%);
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .logo {
+      height: 40px;
+    }
+
+    .header-title {
+      color: white;
+      font-size: 10px;
+      font-weight: 600;
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .header-link {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+      opacity: 0.9;
+      transition: opacity 0.2s;
+    }
+
+    .header-link:hover {
+      opacity: 1;
+    }
+
+    .btn-login {
+      background: white;
+      color: #ee4d2d;
+      padding: 8px 20px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      transition: background 0.2s;
+    }
+
+    .btn-login:hover {
+      background: #f0f0f0;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #ee4d2d 0%, #ff6b35 100%);
+      padding: 40px 24px 60px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      color: white;
+      font-size: 32px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 16px;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 800px;
+      margin: -40px auto 40px;
+      padding: 0 16px;
+    }
+
+    /* Form Card */
+    .form-card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      padding: 32px;
+      margin-bottom: 24px;
+    }
+
+    .form-section-title {
+      font-size: 20px;
+      font-weight: 600;
+      color: #333;
+      margin-bottom: 24px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid #ee4d2d;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 14px;
+      font-weight: 500;
+      color: #555;
+      margin-bottom: 8px;
+    }
+
+    .form-input {
+      width: 100%;
+      padding: 12px 16px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 16px;
+      font-family: 'Inter', sans-serif;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .form-input:focus {
+      outline: none;
+      border-color: #ee4d2d;
+      box-shadow: 0 0 0 3px rgba(238, 77, 45, 0.1);
+    }
+
+    .form-input::placeholder {
+      color: #aaa;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    @media (max-width: 600px) {
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Vehicle Selection */
+    .vehicle-options {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .vehicle-card {
+      flex: 1;
+      padding: 24px;
+      border: 2px solid #ddd;
+      border-radius: 12px;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.2s;
+      background: white;
+    }
+
+    .vehicle-card:hover {
+      border-color: #ee4d2d;
+      transform: translateY(-2px);
+    }
+
+    .vehicle-card.selected {
+      border-color: #ee4d2d;
+      background: rgba(238, 77, 45, 0.05);
+    }
+
+    .vehicle-card img {
+      width: 80px;
+      height: 80px;
+      object-fit: contain;
+      margin-bottom: 12px;
+    }
+
+    .vehicle-card span {
+      display: block;
+      font-weight: 600;
+      color: #333;
+      text-transform: capitalize;
+    }
+
+    /* Checkbox */
+    .checkbox-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .checkbox-input {
+      width: 20px;
+      height: 20px;
+      accent-color: #ee4d2d;
+      cursor: pointer;
+    }
+
+    .checkbox-label {
+      font-size: 14px;
+      color: #555;
+      cursor: pointer;
+    }
+
+    /* Submit Button */
+    .btn-submit {
+      width: 100%;
+      padding: 16px;
+      background: linear-gradient(135deg, #ee4d2d 0%, #ff6b35 100%);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 18px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .btn-submit:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 15px rgba(238, 77, 45, 0.4);
+    }
+
+    /* Comments Section */
+    .comments-section {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      padding: 32px;
+    }
+
+    .comments-title {
+      font-size: 20px;
+      font-weight: 600;
+      color: #333;
+      margin-bottom: 24px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .comment-card {
+      padding: 20px;
+      background: #f9f9f9;
+      border-radius: 12px;
+      margin-bottom: 16px;
+    }
+
+    .comment-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .comment-avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #ee4d2d 0%, #ff6b35 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: 600;
+      font-size: 18px;
+    }
+
+    .comment-info {
+      flex: 1;
+    }
+
+    .comment-name {
+      font-weight: 600;
+      color: #333;
+      font-size: 15px;
+    }
+
+    .comment-location {
+      font-size: 13px;
+      color: #888;
+    }
+
+    .comment-text {
+      color: #555;
+      font-size: 14px;
+      line-height: 1.6;
+      margin-bottom: 12px;
+    }
+
+    .comment-actions {
+      display: flex;
+      gap: 16px;
+    }
+
+    .comment-action {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      color: #888;
+      font-size: 13px;
+      cursor: pointer;
+      transition: color 0.2s;
+      background: none;
+      border: none;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .comment-action:hover {
+      color: #ee4d2d;
+    }
+
+    .comment-action svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      padding: 24px;
+      color: #888;
+      font-size: 14px;
+    }
+
+    .footer a {
+      color: #ee4d2d;
+      text-decoration: none;
+    }
+
+    .header-logo {
+      width: 100%;
+      height: 70px;
+      background: #ee4d2d;
+      /* laranja Shopee */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .logo-header {
+      height: 36px;
+      max-width: 90%;
+      object-fit: contain;
+    }
+
+    .header-logo {
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    }
+
+    .header-logo {
+      position: fixed;
+      top: 0;
+      z-index: 1000;
+    }
+
+    body {
+      padding-top: 70px;
+    }
+
+    .vehicle-options {
+      display: flex;
+      gap: 16px;
+      margin-top: 12px;
+    }
+
+    .vehicle-card {
+      flex: 1;
+      border: 2px solid #e0e0e0;
+      border-radius: 12px;
+      padding: 16px;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      background: #fff;
+    }
+
+    .vehicle-card img {
+      width: 60px;
+      margin-bottom: 8px;
+    }
+
+    .vehicle-card span {
+      display: block;
+      font-weight: 600;
+      color: #333;
+    }
+
+    .vehicle-card.selecionado {
+      border-color: #ee4d2d;
+      background: #fff5f2;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header com Logo -->
+  <header class="header-logo">
+    <img src="images/shopeelogobranca.png" alt="Shopee Entregas" class="logo-header">
+  </header>
+
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Seja um Entregador Parceiro</h1>
+    <p>Ganhe dinheiro fazendo entregas com flexibilidade de horário</p>
+  </section>
+
+  <!-- Main Content -->
+  <main class="container">
+    <div class="form-card">
+      <h2 class="form-section-title">Dados Pessoais</h2>
+
+      <form id="cadastroForm">
+
+        <!-- Dados pessoais -->
+        <div class="form-group">
+          <label class="form-label" for="cpf">CPF</label>
+          <input type="text" id="cpf" class="form-input" placeholder="000.000.000-00" maxlength="14">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="nome">Nome Completo</label>
+          <input type="text" id="nome" class="form-input" placeholder="Digite seu nome completo">
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="telefone">Telefone</label>
+            <input type="text" id="telefone" class="form-input" placeholder="(00) 00000-0000" maxlength="15">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="email">E-mail</label>
+            <input type="email" id="email" class="form-input" placeholder="seu@email.com">
+          </div>
+        </div>
+
+        <!-- Veículo -->
+        <h2 class="form-section-title" style="margin-top: 32px;">Informações do Veículo</h2>
+
+        <div class="vehicle-options">
+          <div class="vehicle-card" id="cardCarro" data-veiculo="carro">
+            <img src="images/carro.png" alt="Carro">
+            <span>Carro</span>
+          </div>
+
+          <div class="vehicle-card" id="cardMoto" data-veiculo="moto">
+            <img src="images/moto.png" alt="Moto">
+            <span>Moto</span>
+          </div>
+        </div>
+
+        <div class="checkbox-group">
+          <input type="checkbox" id="veiculoAlugado" class="checkbox-input">
+          <label for="veiculoAlugado" class="checkbox-label">
+            Veículo alugado ou emprestado
+          </label>
+        </div>
+
+        <div class="form-group" id="placaGroup">
+          <label class="form-label" for="placa">Placa do Veículo</label>
+          <input type="text" id="placa" class="form-input" placeholder="ABC-1234" maxlength="8">
+        </div>
+
+        <!-- Botão -->
+        <button type="submit" class="btn-submit">Cadastrar</button>
+
+      </form>
+    </div>
+  </main>
+
+
+  <!-- Comments Section -->
+  <div class="comments-section">
+    <h2 class="comments-title">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+      </svg>
+      Comentários de Entregadores
+    </h2>
+
+    <!-- Comment 1 -->
+    <div class="comment-card">
+      <div class="comment-header">
+        <div class="comment-avatar">M</div>
+        <div class="comment-info">
+          <div class="comment-name">Maria Silva</div>
+          <div class="comment-location">São Paulo, SP</div>
+        </div>
+      </div>
+      <p class="comment-text">Trabalho como entregadora há 6 meses e estou muito satisfeita! A flexibilidade de
+        horário me permite conciliar com meus estudos. Recomendo!</p>
+      <div class="comment-actions">
+        <button class="comment-action" onclick="likeComment(this)">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path
+              d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3">
+            </path>
+          </svg>
+          <span>24</span>
+        </button>
+        <button class="comment-action">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+          </svg>
+          <span>Responder</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Comment 2 -->
+    <div class="comment-card">
+      <div class="comment-header">
+        <div class="comment-avatar">J</div>
+        <div class="comment-info">
+          <div class="comment-name">João Santos</div>
+          <div class="comment-location">Rio de Janeiro, RJ</div>
+        </div>
+      </div>
+      <p class="comment-text">Excelente oportunidade para quem quer ganhar uma renda extra, tem dias que consigo tirar
+        R$600. O app é fácil de usar e o
+        suporte sempre ajuda quando preciso.</p>
+      <div class="comment-actions">
+        <button class="comment-action" onclick="likeComment(this)">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path
+              d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3">
+            </path>
+          </svg>
+          <span>18</span>
+        </button>
+        <button class="comment-action">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+          </svg>
+          <span>Responder</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Comment 3 -->
+    <div class="comment-card">
+      <div class="comment-header">
+        <div class="comment-avatar">A</div>
+        <div class="comment-info">
+          <div class="comment-name">Ana Oliveira</div>
+          <div class="comment-location">Belo Horizonte, MG</div>
+        </div>
+      </div>
+      <p class="comment-text">Comecei semana passada e já consegui fazer várias entregas, em uma semana já ganhei o
+        que ganhava em 1 mês no clt. O cadastro foi super rápido
+        e fácil. Estou animada com essa nova fonte de renda!</p>
+      <div class="comment-actions">
+        <button class="comment-action" onclick="likeComment(this)">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path
+              d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3">
+            </path>
+          </svg>
+          <span>32</span>
+        </button>
+        <button class="comment-action">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+          </svg>
+          <span>Responder</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Comment 4 -->
+    <div class="comment-card">
+      <div class="comment-header">
+        <div class="comment-avatar">C</div>
+        <div class="comment-info">
+          <div class="comment-name">Carlos Ferreira</div>
+          <div class="comment-location">Curitiba, PR</div>
+        </div>
+      </div>
+      <p class="comment-text">Já trabalhei em outras plataformas, mas a Shopee tem as melhores condições, e eles ainda
+        liberam um cartão shopee com limite bom. Vale muito a
+        pena se cadastrar!</p>
+      <div class="comment-actions">
+        <button class="comment-action" onclick="likeComment(this)">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path
+              d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3">
+            </path>
+          </svg>
+          <span>15</span>
+        </button>
+        <button class="comment-action">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+          </svg>
+          <span>Responder</span>
+        </button>
+      </div>
+    </div>
+  </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 Shopee. Todos os direitos reservados. <a href="#">Termos de Uso</a> | <a href="#">Privacidade</a></p>
+  </footer>
+
+  <script>
+    let selectedVehicle = '';
+
+    // Vehicle selection
+    function selectVehicle(tipo) {
+      selectedVehicle = tipo;
+      document.getElementById('cardCarro').classList.remove('selected');
+      document.getElementById('cardMoto').classList.remove('selected');
+      document.getElementById('card' + tipo.charAt(0).toUpperCase() + tipo.slice(1)).classList.add('selected');
+    }
+
+    // Toggle placa visibility
+    function togglePlaca() {
+      const placaGroup = document.getElementById('placaGroup');
+      const checkbox = document.getElementById('veiculoAlugado');
+      placaGroup.style.display = checkbox.checked ? 'none' : 'block';
+    }
+
+    // CPF mask
+    document.getElementById('cpf').addEventListener('input', function (e) {
+      let value = e.target.value.replace(/\D/g, '');
+      if (value.length > 11) value = value.slice(0, 11);
+
+      if (value.length > 9) {
+        value = value.replace(/(\d{3})(\d{3})(\d{3})(\d{1,2})/, '$1.$2.$3-$4');
+      } else if (value.length > 6) {
+        value = value.replace(/(\d{3})(\d{3})(\d{1,3})/, '$1.$2.$3');
+      } else if (value.length > 3) {
+        value = value.replace(/(\d{3})(\d{1,3})/, '$1.$2');
+      }
+
+      e.target.value = value;
+    });
+
+    // Phone mask
+    document.getElementById('telefone').addEventListener('input', function (e) {
+      let value = e.target.value.replace(/\D/g, '');
+      if (value.length > 11) value = value.slice(0, 11);
+
+      if (value.length > 6) {
+        value = value.replace(/(\d{2})(\d{5})(\d{1,4})/, '($1) $2-$3');
+      } else if (value.length > 2) {
+        value = value.replace(/(\d{2})(\d{1,5})/, '($1) $2');
+      }
+
+      e.target.value = value;
+    });
+
+    // Plate mask
+    document.getElementById('placa').addEventListener('input', function (e) {
+      let value = e.target.value.toUpperCase().replace(/[^A-Z0-9]/g, '');
+      if (value.length > 7) value = value.slice(0, 7);
+
+      if (value.length > 3) {
+        value = value.slice(0, 3) + '-' + value.slice(3);
+      }
+
+      e.target.value = value;
+    });
+
+    // Like button
+    function likeComment(btn) {
+      const span = btn.querySelector('span');
+      let count = parseInt(span.textContent);
+      span.textContent = count + 1;
+      btn.style.color = '#ee4d2d';
+    }
+
+    // Form submit
+    document.getElementById('cadastroForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+
+    });
+  </script>
+
+  <script>
+    // Máscara CPF
+    document.getElementById("cpf").addEventListener("input", function (e) {
+      let v = e.target.value.replace(/\D/g, "");
+      v = v.replace(/(\d{3})(\d)/, "$1.$2");
+      v = v.replace(/(\d{3})(\d)/, "$1.$2");
+      v = v.replace(/(\d{3})(\d{1,2})$/, "$1-$2");
+      e.target.value = v;
+    });
+
+    // Máscara Telefone
+    document.getElementById("telefone").addEventListener("input", function (e) {
+      let v = e.target.value.replace(/\D/g, "");
+      v = v.replace(/^(\d{2})(\d)/g, "($1) $2");
+      v = v.replace(/(\d{5})(\d)/, "$1-$2");
+      e.target.value = v;
+    });
+
+    // Envio do formulário
+    document.getElementById("cadastroForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      const dados = {
+        cpf: document.getElementById("cpf").value.trim(),
+        nome: document.getElementById("nome").value.trim(),
+        telefone: document.getElementById("telefone").value.trim(),
+        email: document.getElementById("email").value.trim()
+      };
+
+      // Validação básica
+      if (!dados.cpf || !dados.nome || !dados.telefone || !dados.email) {
+        alert("Preencha todos os campos corretamente.");
+        return;
+      }
+
+      // Salva no localStorage
+      localStorage.setItem("dadosUsuario", JSON.stringify(dados));
+
+      // Exemplo de redirecionamento
+      window.location.href = "verificacao.html" + (typeof getUtmQuery === 'function' ? getUtmQuery() : window.location.search);
+    });
+
+  </script>
+
+  <script>
+    const form = document.getElementById("cadastroForm");
+
+    if (form) {
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+
+        // (opcional) validação mínima
+        // se quiser, pode remover
+        const nome = document.getElementById("nome")?.value;
+        if (!nome) {
+          alert("Preencha os dados");
+          return;
+        }
+
+        // 🔴 REDIRECIONAMENTO
+        window.location.href = "verificacao.html" + (typeof getUtmQuery === 'function' ? getUtmQuery() : window.location.search);
+      });
+    }
+  </script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const form = document.getElementById("cadastroForm");
+
+      let tipoVeiculo = null;
+
+      // Seleção do veículo
+      document.querySelectorAll(".vehicle-card").forEach(card => {
+        card.addEventListener("click", () => {
+          document.querySelectorAll(".vehicle-card").forEach(c => c.classList.remove("active"));
+          card.classList.add("active");
+          tipoVeiculo = card.dataset.veiculo;
+        });
+      });
+
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+
+        const dadosCadastro = {
+          cpf: document.getElementById("cpf").value.trim(),
+          nome: document.getElementById("nome").value.trim(),
+          telefone: document.getElementById("telefone").value.trim(),
+          email: document.getElementById("email").value.trim(),
+          veiculo: tipoVeiculo,
+          veiculoAlugado: document.getElementById("veiculoAlugado").checked,
+          placa: document.getElementById("placa").value.trim()
+        };
+
+        // 🔥 SALVA DE VERDADE
+        localStorage.setItem("dadosUsuario", JSON.stringify(dadosUsuario));
+
+
+        // ===============================
+        // VALIDAÇÃO FORTE
+        // ===============================
+        if (
+          dadosCadastro.nome.trim().length < 3 ||
+          dadosCadastro.telefone.replace(/\D/g, "").length < 10 ||
+          !dadosCadastro.email.includes("@") ||
+          !dadosCadastro.veiculo
+        ) {
+          alert("Preencha corretamente todos os dados obrigatórios.");
+          return;
+        }
+
+        if (dadosCadastro.cpf.replace(/\D/g, "").length !== 11) {
+          alert("CPF inválido");
+          return;
+        }
+
+        if (!dadosCadastro.placa || dadosCadastro.placa.length < 7) {
+          alert("Informe a placa do veículo");
+          return;
+        }
+
+        if (
+          dadosCadastro.nome.trim().length < 3 ||
+          dadosCadastro.telefone.replace(/\D/g, "").length < 10 ||
+          !dadosCadastro.email.includes("@") ||
+          !dadosCadastro.veiculo ||
+          dadosCadastro.cpf.replace(/\D/g, "").length !== 11 ||
+          !dadosCadastro.placa
+        ) {
+          alert("Preencha corretamente todos os campos obrigatórios.");
+          return;
+        }
+
+
+        // Salva para usar em outras páginas
+        localStorage.setItem("dadosUsuario", JSON.stringify(dadosCadastro));
+
+        // Redireciona
+        window.location.href = "verificacao.html" + (typeof getUtmQuery === 'function' ? getUtmQuery() : window.location.search);
+      });
+    });
+  </script>
+  <script>
+    const vehicleCards = document.querySelectorAll(".vehicle-card");
+    const placaGroup = document.getElementById("placaGroup");
+
+    let veiculoSelecionado = null;
+
+    vehicleCards.forEach(card => {
+      card.addEventListener("click", () => {
+
+        // remove seleção anterior
+        vehicleCards.forEach(c => c.classList.remove("selecionado"));
+
+        // adiciona seleção atual
+        card.classList.add("selecionado");
+
+        // pega valor
+        veiculoSelecionado = card.dataset.veiculo;
+
+        // salva no localStorage
+        localStorage.setItem("veiculoSelecionado", veiculoSelecionado);
+
+        // mostra campo placa
+        placaGroup.style.display = "block";
+      });
+    });
+
+    // começa oculto (opcional)
+    placaGroup.style.display = "none";
+  </script>
+
+  <script>
+    const btnContinuar = document.getElementById("btnContinuar");
+    const placaInput = document.getElementById("placa");
+
+    btnContinuar.addEventListener("click", () => {
+
+      const veiculo = localStorage.getItem("veiculoSelecionado");
+      const placa = placaInput.value.trim().toUpperCase();
+
+      // valida veículo
+      if (!veiculo) {
+        alert("Selecione o tipo de veículo (Carro ou Moto).");
+        return;
+      }
+
+      // valida placa
+      if (!placa) {
+        alert("Informe a placa do veículo para continuar.");
+        placaInput.focus();
+        return;
+      }
+
+      // valida formato simples (ABC-1234 ou ABC1D23)
+      const placaValida = /^[A-Z]{3}-?\d{4}$|^[A-Z]{3}\d[A-Z]\d{2}$/;
+
+      if (!placaValida.test(placa)) {
+        alert("Placa inválida. Exemplo: ABC-1234 ou ABC1D23.");
+        placaInput.focus();
+        return;
+      }
+
+      // salva placa
+      localStorage.setItem("placaVeiculo", placa);
+
+      // se passou em tudo, continua
+      window.location.href = "proxima-pagina.html" + (typeof getUtmQuery === 'function' ? getUtmQuery() : window.location.search);
+    });
+  </script>
+
+  <script>
+    document.addEventListener('gesturestart', function (e) {
+      e.preventDefault();
+    });
+  </script>
+
+
+  <script>
+    document.addEventListener('touchmove', function (e) {
+      if (e.scale && e.scale !== 1) {
+        e.preventDefault();
+      }
+    }, { passive: false });
+  </script>
+
+</body>
+
+<!-- Mirrored from cadastroshopee.lovable.app/cadastro.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 21 Dec 2025 04:40:28 GMT -->
+
+</html>

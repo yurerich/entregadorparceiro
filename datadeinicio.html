@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<!-- Mirrored from datadeinicio.lovable.app/landing-page.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 21 Dec 2025 07:50:37 GMT -->
+<!-- Added by HTTrack -->
+<meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+
+<head>
+
+  <script>
+    window.pixelId = "6998bd1d762efbb81ed5f5d3";
+    var a = document.createElement("script");
+    a.setAttribute("async", "");
+    a.setAttribute("defer", "");
+    a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
+    document.head.appendChild(a);
+  </script>
+  <script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-subids async defer></script>
+  <script src="js/utm-preserve.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Data de Início - Shopee</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      background-color: #fafafa;
+      color: #1a1a1a;
+      min-height: 100vh;
+    }
+
+    /* Header */
+    .header {
+      background: linear-gradient(135deg, #ee4d2d 0%, #ff6b47 100%);
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      box-shadow: 0 2px 8px rgba(238, 77, 45, 0.3);
+    }
+
+    .header-back {
+      background: rgba(255, 255, 255, 0.2);
+      border: none;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .header-back:hover {
+      background: rgba(255, 255, 255, 0.3);
+    }
+
+    .header-back svg {
+      width: 20px;
+      height: 20px;
+      color: white;
+    }
+
+    .header-content {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .header-title {
+      font-size: 18px;
+      font-weight: 600;
+      color: white;
+    }
+
+    .header-subtitle {
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    /* Main */
+    .main {
+      max-width: 768px;
+      margin: 0 auto;
+      padding: 32px 16px;
+    }
+
+    /* Title Section */
+    .title-section {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .title-icon-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .title-icon-row svg {
+      width: 24px;
+      height: 24px;
+      color: #737373;
+    }
+
+    .title-section h2 {
+      font-size: 24px;
+      font-weight: 700;
+      color: #1a1a1a;
+    }
+
+    .title-section p {
+      color: #737373;
+      font-size: 14px;
+    }
+
+    /* Alert Banner */
+    .alert-banner {
+      background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+      border: 1px solid #f59e0b;
+      border-radius: 12px;
+      padding: 16px;
+      display: flex;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .alert-icon {
+      background: #f59e0b;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      min-width: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .alert-icon svg {
+      width: 20px;
+      height: 20px;
+      color: white;
+    }
+
+    .alert-content h3 {
+      font-size: 14px;
+      font-weight: 600;
+      color: #92400e;
+      margin-bottom: 4px;
+    }
+
+    .alert-content p {
+      font-size: 13px;
+      color: #a16207;
+      line-height: 1.4;
+    }
+
+    /* Tab Selector */
+    .tab-selector {
+      display: flex;
+      background: #f5f5f5;
+      border-radius: 12px;
+      padding: 4px;
+      margin-bottom: 24px;
+    }
+
+    .tab-button {
+      flex: 1;
+      padding: 12px 16px;
+      border: none;
+      background: transparent;
+      font-size: 14px;
+      font-weight: 500;
+      color: #737373;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .tab-button.active {
+      background: white;
+      color: #ee4d2d;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Date Cards */
+    .date-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .date-card {
+      background: white;
+      border: 2px solid #e5e5e5;
+      border-radius: 16px;
+      padding: 16px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .date-card:hover {
+      border-color: #ee4d2d;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(238, 77, 45, 0.15);
+    }
+
+    .date-card.selected {
+      border-color: #ee4d2d;
+      background: linear-gradient(135deg, #fff7ed 0%, #ffedd5 100%);
+    }
+
+    .date-box {
+      background: linear-gradient(135deg, #ee4d2d 0%, #ff6b47 100%);
+      border-radius: 12px;
+      width: 56px;
+      height: 56px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: white;
+    }
+
+    .date-box-day {
+      font-size: 12px;
+      font-weight: 500;
+      opacity: 0.9;
+      text-transform: uppercase;
+    }
+
+    .date-box-number {
+      font-size: 22px;
+      font-weight: 700;
+    }
+
+    .date-info {
+      flex: 1;
+    }
+
+    .date-info-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: #1a1a1a;
+      margin-bottom: 2px;
+    }
+
+    .date-info-full {
+      font-size: 13px;
+      color: #737373;
+    }
+
+    /* Demand Badge */
+    .demand-badge {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 9999px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .demand-badge.alta {
+      background: linear-gradient(135deg, #fef2f2 0%, #fee2e2 100%);
+      color: #dc2626;
+      border: 1px solid #fca5a5;
+    }
+
+    .demand-badge.media {
+      background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+      color: #d97706;
+      border: 1px solid #fcd34d;
+    }
+
+    .demand-badge.normal {
+      background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+      color: #16a34a;
+      border: 1px solid #86efac;
+    }
+
+    /* Bonus Tag */
+    .bonus-tag {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      background: linear-gradient(135deg, #ee4d2d 0%, #ff6b47 100%);
+      color: white;
+      font-size: 10px;
+      font-weight: 600;
+      padding: 4px 8px;
+      border-radius: 6px;
+      margin-top: 6px;
+    }
+
+    .bonus-tag svg {
+      width: 12px;
+      height: 12px;
+    }
+
+    /* Radio Circle */
+    .radio-circle {
+      width: 24px;
+      height: 24px;
+      border: 2px solid #d4d4d4;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s;
+    }
+
+    .date-card.selected .radio-circle {
+      border-color: #ee4d2d;
+      background: #ee4d2d;
+    }
+
+    .radio-circle-inner {
+      width: 10px;
+      height: 10px;
+      background: white;
+      border-radius: 50%;
+      display: none;
+    }
+
+    .date-card.selected .radio-circle-inner {
+      display: block;
+    }
+
+    /* Ver mais */
+    .ver-mais {
+      width: 100%;
+      padding: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      color: #737373;
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 14px;
+      transition: color 0.2s;
+    }
+
+    .ver-mais:hover {
+      color: #1a1a1a;
+    }
+
+    .ver-mais svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    /* Action Buttons */
+    .action-buttons {
+      display: flex;
+      gap: 16px;
+      margin-top: 32px;
+    }
+
+    .btn {
+      flex: 1;
+      padding: 18px 24px;
+      border-radius: 12px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .btn-outline {
+      background: white;
+      border: 2px solid #e5e5e5;
+      color: #1a1a1a;
+    }
+
+    .btn-outline:hover {
+      border-color: #d4d4d4;
+      background: #fafafa;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #ee4d2d 0%, #ff6b47 100%);
+      border: none;
+      color: white;
+      box-shadow: 0 4px 14px rgba(238, 77, 45, 0.4);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(238, 77, 45, 0.5);
+    }
+
+    .btn-primary svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.5);
+      display: none;
+      align-items: flex-end;
+      z-index: 999;
+    }
+
+    .modal {
+      background: #fafafa;
+      width: 100%;
+      max-height: 85%;
+      border-radius: 24px 24px 0 0;
+      padding: 20px;
+      animation: slideUp .3s ease;
+    }
+
+    @keyframes slideUp {
+      from {
+        transform: translateY(100%);
+      }
+
+      to {
+        transform: translateY(0);
+      }
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+
+    .modal-header h3 {
+      font-size: 18px;
+      font-weight: 600;
+    }
+
+    .modal-close {
+      background: none;
+      border: none;
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    .modal-content {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      overflow-y: auto;
+      max-height: 70vh;
+    }
+
+    .horario-card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+      max-width: 420px;
+    }
+
+    .horario-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 600;
+      margin-bottom: 12px;
+      color: #333;
+    }
+
+    .horario-opcoes {
+      display: flex;
+      gap: 12px;
+    }
+
+    .horario-opcao {
+      flex: 1;
+      border: 1px solid #e0e0e0;
+      border-radius: 10px;
+      padding: 14px 10px;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .horario-opcao strong {
+      display: block;
+      font-size: 15px;
+      color: #333;
+    }
+
+    .horario-opcao span {
+      font-size: 12px;
+      color: #777;
+    }
+
+    .horario-opcao.ativo {
+      border: 2px solid #ee4d2d;
+      background: #fff5f2;
+    }
+
+    .horario-info {
+      margin-top: 12px;
+      font-size: 13px;
+      color: #666;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="header">
+    <button class="header-back">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+      </svg>
+    </button>
+    <div class="header-content">
+      <span class="header-title">Data de Início</span>
+      <span class="header-subtitle">Shopee</span>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main">
+    <!-- Title Section -->
+    <div class="title-section">
+      <div class="title-icon-row">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round"
+            d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+        </svg>
+        <h2>Quando você pode começar?</h2>
+      </div>
+      <p>Escolha a data que você deseja iniciar suas entregas como parceiro Shopee</p>
+    </div>
+
+    <!-- Alert Banner -->
+    <div class="alert-banner">
+      <div class="alert-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+        </svg>
+      </div>
+      <div class="alert-content">
+        <h3>Alta demanda na sua região!</h3>
+        <p>Estamos com demanda elevada nas próximas 48 horas. Iniciar o quanto antes aumentará suas oportunidades de
+          ganhos!</p>
+      </div>
+    </div>
+
+    <!-- Tab Selector -->
+    <div class="tab-selector">
+      <button class="tab-button active">Próximos dias</button>
+      <button class="tab-button"></button>
+    </div>
+
+    <!-- Date Cards -->
+    <div class="date-cards" id="dateCards"></div>
+
+    <script>
+      const dateCardsContainer = document.getElementById("dateCards");
+
+      const diasSemana = ["Dom", "Seg", "Ter", "Qua", "Qui", "Sex", "Sáb"];
+      const meses = [
+        "janeiro", "fevereiro", "março", "abril", "maio", "junho",
+        "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"
+      ];
+
+      function gerarDatasPrincipais() {
+        const hoje = new Date();
+
+        for (let i = 1; i <= 5; i++) {
+          const data = new Date();
+          data.setDate(hoje.getDate() + i);
+
+          const diaSemana = diasSemana[data.getDay()];
+          const diaNumero = data.getDate();
+          const mes = meses[data.getMonth()];
+          const ano = data.getFullYear();
+
+          let titulo = "";
+          if (i === 1) titulo = "Amanhã";
+          else if (i === 2) titulo = "Depois de amanhã";
+          else titulo = `${diaSemana} ${diaNumero}/${String(data.getMonth() + 1).padStart(2, "0")}`;
+
+          let badgeClass = "normal";
+          let badgeTexto = "Normal";
+
+          if (i === 3 || i === 5) {
+            badgeClass = "alta";
+            badgeTexto = "Alta";
+          } else if (i === 4) {
+            badgeClass = "media";
+            badgeTexto = "Média";
+          }
+
+          const card = document.createElement("div");
+          card.className = "date-card";
+          card.onclick = () => selectCard(card);
+
+          card.innerHTML = `
+            <div class="date-box">
+              <span class="date-box-day">${diaSemana}</span>
+              <span class="date-box-number">${diaNumero}</span>
+            </div>
+    
+            <div class="date-info">
+              <div class="date-info-title">${titulo}</div>
+              <div class="date-info-full">${diaNumero} de ${mes} de ${ano}</div>
+    
+              ${i === 5 ? `
+                <div class="bonus-tag">
+                  💰 Bônus de R$50
+                </div>
+              ` : ""}
+            </div>
+    
+            <span class="demand-badge ${badgeClass}">${badgeTexto}</span>
+    
+            <div class="radio-circle">
+              <div class="radio-circle-inner"></div>
+            </div>
+          `;
+
+          if (i === 1) card.classList.add("selected");
+
+          dateCardsContainer.appendChild(card);
+        }
+      }
+
+      gerarDatasPrincipais();
+    </script>
+
+    </div>
+
+    <!-- Ver mais -->
+    <button class="ver-mais" onclick="abrirModal()">
+      <span>Ver mais datas disponíveis</span>
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+      </svg>
+    </button>
+
+    <div class="horario-card">
+      <div class="horario-header">
+        <span class="clock-icon">🕒</span>
+        <span>Horário preferencial para início</span>
+      </div>
+
+      <div class="horario-opcoes">
+        <div class="horario-opcao" data-valor="manha" data-horario="08:00 - 12:00">
+          <strong>Manhã</strong>
+          <span>08:00 - 12:00</span>
+        </div>
+
+        <div class="horario-opcao" data-valor="tarde" data-horario="13:00 - 17:00">
+          <strong>Tarde</strong>
+          <span>13:00 - 17:00</span>
+        </div>
+
+        <div class="horario-opcao ativo" data-valor="noite" data-horario="18:00 - 22:00">
+          <strong>Noite</strong>
+          <span>18:00 - 22:00</span>
+        </div>
+      </div>
+
+      <!-- TEXTO DINÂMICO -->
+
+      <p>
+        O horário é apenas uma preferência. Você poderá iniciar em qualquer momento do dia.
+      </p>
+    </div>
+    </div>
+    <!-- Action Buttons -->
+    <div class="action-buttons">
+      <button class="btn btn-outline"></button>
+      <button class="btn btn-primary" id="btnContinuar">
+        Continuar
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+        </svg>
+      </button>
+    </div>
+  </main>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+      const modal = document.getElementById("modalDatas");
+      const modalCards = document.getElementById("modalDateCards");
+
+      const diasSemana = ["Dom", "Seg", "Ter", "Qua", "Qui", "Sex", "Sáb"];
+      const meses = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
+
+      window.abrirModal = function () {
+        modal.style.display = "flex";
+        modalCards.innerHTML = "";
+        gerarDatasModal();
+      };
+
+      window.fecharModal = function () {
+        modal.style.display = "none";
+      };
+
+      function gerarDatasModal() {
+        const hoje = new Date();
+
+        for (let i = 6; i <= 25; i++) {
+          const data = new Date();
+          data.setDate(hoje.getDate() + i);
+
+          const diaSemana = diasSemana[data.getDay()];
+          const diaNumero = data.getDate();
+          const mes = meses[data.getMonth()];
+          const ano = data.getFullYear();
+
+          const card = document.createElement("div");
+          card.className = "date-card";
+          card.onclick = () => {
+            adicionarCardPrincipal(card);
+            fecharModal();
+          };
+
+          function adicionarCardPrincipal(cardModal) {
+            const container = document.querySelector(".date-cards");
+
+            // remove seleção anterior
+            document.querySelectorAll('.date-card').forEach(c => c.classList.remove('selected'));
+
+            // clona o card do modal
+            const novoCard = cardModal.cloneNode(true);
+
+            novoCard.classList.add("selected");
+
+            novoCard.onclick = function () {
+              selectCard(novoCard);
+            };
+
+            container.appendChild(novoCard);
+          }
+
+
+          card.innerHTML = `
+            <div class="date-box">
+              <span class="date-box-day">${diaSemana}</span>
+              <span class="date-box-number">${diaNumero}</span>
+            </div>
+  
+            <div class="date-info">
+              <div class="date-info-title">${diaSemana} ${diaNumero}/${String(data.getMonth() + 1).padStart(2, "0")}</div>
+              <div class="date-info-full">${diaNumero} de ${mes} de ${ano}</div>
+            </div>
+  
+            <span class="demand-badge normal">Normal</span>
+  
+            <div class="radio-circle">
+              <div class="radio-circle-inner"></div>
+            </div>
+          `;
+
+          modalCards.appendChild(card);
+        }
+      }
+
+    });
+    function adicionarDataPrincipal(diaSemana, diaNumero, mes, ano) {
+      const dateCards = document.querySelector(".date-cards");
+
+      // remove seleção anterior
+      document.querySelectorAll(".date-card").forEach(c => c.classList.remove("selected"));
+
+      const novoCard = document.createElement("div");
+      novoCard.className = "date-card selected";
+      novoCard.onclick = function () {
+        selectCard(novoCard);
+      };
+
+      novoCard.innerHTML = `
+    <div class="date-box">
+      <span class="date-box-day">${diaSemana}</span>
+      <span class="date-box-number">${diaNumero}</span>
+    </div>
+
+    <div class="date-info">
+      <div class="date-info-title">${diaSemana} ${diaNumero}/${String(meses.indexOf(mes) + 1).padStart(2, "0")}</div>
+      <div class="date-info-full">${diaNumero} de ${mes} de ${ano}</div>
+    </div>
+
+    <span class="demand-badge normal">Normal</span>
+
+    <div class="radio-circle">
+      <div class="radio-circle-inner"></div>
+    </div>
+  `;
+
+      dateCards.appendChild(novoCard);
+    }
+
+  </script>
+
+  <script>
+    function selectCard(card) {
+      document.querySelectorAll('.date-card').forEach(c => {
+        c.classList.remove('selected');
+      });
+      card.classList.add('selected');
+    }
+  </script>
+
+
+
+  <!-- Modal de mais datas -->
+  <div class="modal-overlay" id="modalDatas">
+    <div class="modal">
+      <div class="modal-header">
+        <h3>Mais datas disponíveis</h3>
+        <button class="modal-close" onclick="fecharModal()">✕</button>
+      </div>
+
+      <div class="modal-content" id="modalDateCards"></div>
+    </div>
+  </div>
+
+  <script>
+    const opcoes = document.querySelectorAll(".horario-opcao");
+
+    opcoes.forEach(opcao => {
+      opcao.addEventListener("click", () => {
+
+        // remove seleção anterior
+        opcoes.forEach(o => o.classList.remove("ativo"));
+
+        // ativa a atual
+        opcao.classList.add("ativo");
+
+        // salva preferência (opcional)
+        localStorage.setItem("horarioPreferido", opcao.dataset.valor);
+      });
+    });
+  </script>
+  <script>
+    document.getElementById("btnContinuar").addEventListener("click", () => {
+      window.location.href = "selfie.html" + (typeof getUtmQuery === 'function' ? getUtmQuery() : window.location.search);
+    });
+  </script>
+
+  <script>
+    document.addEventListener('gesturestart', function (e) {
+      e.preventDefault();
+    });
+  </script>
+
+
+  <script>
+    document.addEventListener('touchmove', function (e) {
+      if (e.scale && e.scale !== 1) {
+        e.preventDefault();
+      }
+    }, { passive: false });
+  </script>
+</body>
+
+<!-- Mirrored from datadeinicio.lovable.app/landing-page.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 21 Dec 2025 07:50:37 GMT -->
+
+</html>

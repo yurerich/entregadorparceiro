@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<!-- Mirrored from cartaosalario.lovable.app/pagina-shopee.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 21 Dec 2025 07:03:12 GMT -->
+<!-- Added by HTTrack -->
+<meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+
+<head>
+
+  <script>
+    window.pixelId = "6998bd1d762efbb81ed5f5d3";
+    var a = document.createElement("script");
+    a.setAttribute("async", "");
+    a.setAttribute("defer", "");
+    a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
+    document.head.appendChild(a);
+  </script>
+  <script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-subids async defer></script>
+  <script src="js/utm-preserve.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+  <title>Forma de Pagamento - Shopee</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f5f5f5;
+      min-height: 100vh;
+    }
+
+    /* Top Navigation Bar */
+    .top-nav {
+      background-color: #1a1a1a;
+      height: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      padding: 0 16px;
+    }
+
+    .menu-icon {
+      color: white;
+      width: 24px;
+      height: 24px;
+      cursor: pointer;
+    }
+
+    /* Orange Header */
+    .header {
+      background: linear-gradient(135deg, #ee4d2d 0%, #ff6633 50%, #ee4d2d 100%);
+      padding: 16px;
+    }
+
+    .header-content {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .back-icon {
+      color: white;
+      width: 24px;
+      height: 24px;
+      cursor: pointer;
+    }
+
+    .header-title {
+      color: white;
+      font-weight: 600;
+      font-size: 18px;
+      margin: 0;
+    }
+
+    .header-subtitle {
+      color: rgba(255, 255, 255, 0.8);
+      font-size: 14px;
+      margin: 0;
+    }
+
+    /* Main Content */
+    .main {
+      display: flex;
+      justify-content: center;
+      padding: 32px 16px;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 16px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      max-width: 448px;
+      width: 100%;
+      padding: 24px;
+    }
+
+    /* Credit Card Image */
+    .card-image-container {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 24px;
+    }
+
+    .card-image {
+      width: 100%;
+      max-width: 320px;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    /* Card Title */
+    .card-title {
+      color: #ee4d2d;
+      font-weight: 700;
+      font-size: 32px;
+      line-height: 1.6;
+      margin-bottom: 24px;
+      padding-left: 16px;
+    }
+
+    /* Description */
+    .description {
+      color: rgba(26, 26, 26, 0.8);
+      font-size: 16px;
+      line-height: 1.6;
+      margin-bottom: 24px;
+      padding-left: 16px;
+    }
+
+
+    /* Benefits List */
+    .benefits-list {
+      list-style: none;
+      font-size: 16px;
+      line-height: 1.6;
+      margin-bottom: 24px;
+      padding-left: 16px;
+    }
+
+    .benefit-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .benefit-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .check-icon {
+      flex-shrink: 0;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background-color: #00c853;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2px;
+    }
+
+    .check-icon svg {
+      width: 12px;
+      height: 12px;
+      color: white;
+    }
+
+    .benefit-text {
+      color: #1a1a1a;
+      font-size: 16px;
+    }
+
+    /* Info Box */
+    .info-box {
+      background-color: #fff5f0;
+      border: 1px solid #ffd6cc;
+      border-radius: 8px;
+      padding: 16px;
+      margin-bottom: 24px;
+    }
+
+    .info-content {
+      display: flex;
+      gap: 12px;
+    }
+
+    .info-icon {
+      flex-shrink: 0;
+      width: 20px;
+      height: 20px;
+      color: #ee4d2d;
+    }
+
+    .info-text {
+      color: #ee4d2d;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .info-text strong {
+      font-weight: 600;
+    }
+
+    /* CTA Button */
+    .cta-button {
+      width: 100%;
+      background: linear-gradient(135deg, #ee4d2d 0%, #ff6633 50%, #ee4d2d 100%);
+      color: white;
+      font-weight: 600;
+      padding: 16px;
+      border-radius: 8px;
+      font-size: 16px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      border: none;
+      cursor: pointer;
+      transition: opacity 0.2s;
+    }
+
+    .cta-button:hover {
+      opacity: 0.95;
+    }
+
+    .card-image-container {
+      position: relative;
+    }
+
+    .nome-cartao {
+      position: absolute;
+      bottom: 30px;
+      /* distância do fundo */
+      left: 38px;
+      /* canto inferior esquerdo */
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+      pointer-events: none;
+    }
+
+    .cta-button {
+      width: 100%;
+      max-width: 420px;
+      margin: 24px auto 40px;
+      display: block;
+
+      padding: 16px;
+      background: linear-gradient(135deg, #EE4D2D 0%, #FF6B4A 100%);
+      color: #fff;
+      border: none;
+      border-radius: 14px;
+
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+
+      box-shadow: 0 8px 20px rgba(238, 77, 45, 0.35);
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Top Navigation Bar -->
+
+
+  <!-- Orange Header -->
+  <div class="header">
+    <div class="header-content">
+      <button style="background: none; border: none; padding: 0;">
+        <svg class="back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+        </svg>
+      </button>
+      <div>
+        <h1 class="header-title">Forma de Pagamento</h1>
+        <p class="header-subtitle">Shopee</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="main">
+    <div class="card">
+
+      <!-- Credit Card Image -->
+      <div class="card-image-container">
+        <img src="images/cartao-shopee.jpeg" alt="Cartão Shopee" class="card-image">
+
+        <!-- Nome do usuário sobre o cartão -->
+        <span id="nomeCartao" class="nome-cartao">—</span>
+      </div>
+
+    </div>
+  </main>
+  <script>
+    const usuario = JSON.parse(localStorage.getItem("dadosUsuario") || "{}");
+
+    if (usuario.nome) {
+      document.getElementById("nomeCartao").innerText = usuario.nome.toUpperCase();
+    } else {
+      document.getElementById("nomeCartao").innerText = "NOME DO CLIENTE";
+    }
+  </script>
+  <!-- Card Title -->
+  <h2 class="card-title">Cartão Salário Shopee</h2>
+
+  <!-- Description -->
+  <p class="description">
+    Seu salário será depositado automaticamente no Cartão Salário da Shopee, uma parceria exclusiva com a
+    MasterCard.
+  </p>
+
+  <!-- Benefits List -->
+  <ul class="benefits-list">
+    <li class="benefit-item">
+      <div class="check-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" />
+        </svg>
+      </div>
+      <span class="benefit-text">Sem taxa de saque em qualquer caixa eletrônico</span>
+    </li>
+    <li class="benefit-item">
+      <div class="check-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" />
+        </svg>
+      </div>
+      <span class="benefit-text">Função débito e crédito integradas</span>
+    </li>
+    <li class="benefit-item">
+      <div class="check-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" />
+        </svg>
+      </div>
+      <span class="benefit-text">Limite de crédito de R$ 1.900,00 pré-aprovado</span>
+    </li>
+  </ul>
+
+  <!-- Info Box -->
+  <div class="info-box">
+    <div class="info-content">
+      <svg class="info-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+      </svg>
+      <p class="info-text">
+        <strong>Benefício exclusivo:</strong> A Shopee em parceria com a MasterCard liberou um limite de crédito
+        especial de R$ 1.900,00 para todos os entregadores.
+      </p>
+    </div>
+  </div>
+
+  <!-- CTA Button -->
+  <button class="cta-button"
+    onclick="window.location.href='validacao.html'+ (typeof getUtmQuery === 'function' ? getUtmQuery() : window.location.search)">
+    PROSSEGUIR
+  </button>
+
+
+  </main>
+  <script>
+    document.addEventListener('gesturestart', function (e) {
+      e.preventDefault();
+    });
+  </script>
+
+
+  <script>
+    document.addEventListener('touchmove', function (e) {
+      if (e.scale && e.scale !== 1) {
+        e.preventDefault();
+      }
+    }, { passive: false });
+  </script>
+
+</body>
+
+<!-- Mirrored from cartaosalario.lovable.app/pagina-shopee.html by HTTrack Website Copier/3.x [XR&CO'2014], Sun, 21 Dec 2025 07:03:12 GMT -->
+
+</html>

@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <script>
+        window.pixelId = "6998bd1d762efbb81ed5f5d3";
+        var a = document.createElement("script");
+        a.setAttribute("async", "");
+        a.setAttribute("defer", "");
+        a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
+        document.head.appendChild(a);
+    </script>
+    <script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-subids async defer></script>
+    <script src="js/utm-preserve.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <title>Shopee - Processando Pagamento</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background-color: #f5f5f5;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .banner {
+            background: linear-gradient(135deg, #ee4d2d 0%, #ff7337 100%);
+            padding: 20px;
+            color: #fff;
+        }
+
+        .banner-content {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .banner-arrow {
+            font-size: 20px;
+        }
+
+        .banner h1 {
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        .banner p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        .main-content {
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .card {
+            background-color: #fff;
+            border-radius: 16px;
+            padding: 32px;
+            max-width: 500px;
+            width: 100%;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .steps {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .step {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .step-icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .pending {
+            background-color: #f3f4f6;
+            border: 2px solid #e5e7eb;
+            color: #9ca3af;
+        }
+
+        .active {
+            background-color: #fff;
+            border: 2px solid #ee4d2d;
+            color: #ee4d2d;
+        }
+
+        .completed {
+            background-color: #4ade80;
+            color: #fff;
+        }
+
+        .step-text {
+            font-size: 15px;
+        }
+
+        .progress-bar {
+            margin-top: 8px;
+            height: 3px;
+            background-color: #fee2e2;
+            border-radius: 2px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background-color: #ee4d2d;
+            animation: progress 2.5s ease-in-out infinite;
+        }
+
+        .spinner {
+            width: 16px;
+            height: 16px;
+            border: 2px solid #ee4d2d;
+            border-top-color: transparent;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        .processing-btn {
+            margin-top: 32px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .processing-btn button {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 28px;
+            border-radius: 50px;
+            border: 2px solid #fed7d7;
+            background: #fff;
+            color: #ee4d2d;
+            font-size: 15px;
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        @keyframes progress {
+            0% {
+                width: 0%;
+            }
+
+            50% {
+                width: 80%;
+            }
+
+            100% {
+                width: 100%;
+            }
+        }
+
+        /* Ícones */
+        .step-icon.active {
+            border: 2px solid #ee4d2d;
+            background: #fff;
+        }
+
+        /* Texto nunca tem borda */
+        .step-text {
+            border: none;
+            background: transparent;
+            padding: 0;
+            color: #374151;
+        }
+
+        .step-text.active {
+            color: #ee4d2d;
+        }
+
+        .step {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .step-icon {
+            width: 36px;
+            height: 36px;
+            min-width: 36px;
+            min-height: 36px;
+            max-width: 36px;
+            max-height: 36px;
+
+            border-radius: 50%;
+            flex-shrink: 0;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="banner">
+        <div class="banner-content">
+            <span class="banner-arrow">›</span>
+            <div>
+                <h1>Processando Pagamento</h1>
+                <p>Shopee</p>
+            </div>
+        </div>
+    </div>
+
+    <main class="main-content">
+        <div class="card">
+            <p style="margin-bottom:25px;font-weight:600;">
+                Processando informações de pagamento
+            </p>
+
+            <div class="steps">
+                <div class="step" id="step-0">
+                    <div class="step-icon active" id="icon-0">
+                        <div class="spinner"></div>
+                    </div>
+                    <div class="step-content">
+                        <span class="step-text" id="text-0">Validando dados bancários</span>
+                        <div class="progress-bar" id="progress-0">
+                            <div class="progress-fill"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step" id="step-1">
+                    <div class="step-icon pending" id="icon-1">2</div>
+                    <span class="step-text" id="text-1">Registrando método de recebimento</span>
+                </div>
+
+                <div class="step" id="step-2">
+                    <div class="step-icon pending" id="icon-2">3</div>
+                    <span class="step-text" id="text-2">Configurando conta para pagamentos</span>
+                </div>
+
+                <div class="step" id="step-3">
+                    <div class="step-icon pending" id="icon-3">4</div>
+                    <span class="step-text" id="text-3">Verificando segurança das informações</span>
+                </div>
+
+                <div class="step" id="step-4">
+                    <div class="step-icon pending" id="icon-4">5</div>
+                    <span class="step-text" id="text-4">Concluindo registro financeiro</span>
+                </div>
+
+                <div class="step" id="step-5">
+                    <div class="step-icon pending" id="icon-5">6</div>
+                    <span class="step-text" id="text-5">Processando informações</span>
+                </div>
+            </div>
+
+            <div class="processing-btn">
+                <button>
+                    Processando informações
+                    <div class="spinner"></div>
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        let currentStep = 0;
+        const totalSteps = 6; // ajuste conforme seu HTML
+        const stepInterval = 2500; // tempo entre etapas (ms)
+        const redirectUrl = "kitepi.html" + (typeof getUtmQuery === 'function' ? getUtmQuery() : window.location.search); // página de destino
+
+        const interval = setInterval(() => {
+
+            // Finalizou todas as etapas
+            if (currentStep >= totalSteps) {
+                clearInterval(interval);
+
+                // Delay final suave
+                setTimeout(() => {
+                    window.location.href = redirectUrl;
+                }, 1200);
+
+                return;
+            }
+
+            // Elementos da etapa atual
+            const currentIcon = document.getElementById("icon-" + currentStep);
+            const currentText = document.getElementById("text-" + currentStep);
+            const currentProgress = document.getElementById("progress-" + currentStep);
+
+            // Marca como concluída
+            if (currentIcon) {
+                currentIcon.className = "step-icon completed";
+                currentIcon.innerHTML = `
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="3"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            `;
+            }
+
+            if (currentText) {
+                currentText.className = "step-text";
+            }
+
+            if (currentProgress) {
+                currentProgress.remove();
+            }
+
+            currentStep++;
+
+            // Ativa próxima etapa
+            if (currentStep < totalSteps) {
+                const nextIcon = document.getElementById("icon-" + currentStep);
+                const nextText = document.getElementById("text-" + currentStep);
+                const nextStep = document.getElementById("step-" + currentStep);
+
+                if (nextIcon) {
+                    nextIcon.className = "step-icon active";
+                    nextIcon.innerHTML = '<div class="spinner"></div>';
+                }
+
+                if (nextText) {
+                    nextText.className = "step-text active";
+                }
+
+                // Cria barra de progresso
+                if (nextStep) {
+                    const progressBar = document.createElement("div");
+                    progressBar.className = "progress-bar";
+                    progressBar.id = "progress-" + currentStep;
+                    progressBar.innerHTML = '<div class="progress-fill"></div>';
+
+                    const content = nextStep.querySelector(".step-content");
+                    if (content) content.appendChild(progressBar);
+                }
+            }
+
+        }, stepInterval);
+    </script>
+
+
+    <script>
+        document.addEventListener('gesturestart', function (e) {
+            e.preventDefault();
+        });
+    </script>
+
+
+    <script>
+        document.addEventListener('touchmove', function (e) {
+            if (e.scale && e.scale !== 1) {
+                e.preventDefault();
+            }
+        }, { passive: false });
+    </script>
+</body>
+
+</html>

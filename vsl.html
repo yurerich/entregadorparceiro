@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <script>
+        window.pixelId = "6998bd1d762efbb81ed5f5d3";
+        var a = document.createElement("script");
+        a.setAttribute("async", "");
+        a.setAttribute("defer", "");
+        a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
+        document.head.appendChild(a);
+    </script>
+    <script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-subids async defer></script>
+    <script src="js/utm-preserve.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <title>Shopee - Tutorial Entregador Oficial</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background-color: #f5f5f5;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .banner {
+            background: linear-gradient(135deg, #ee4d2d 0%, #ff7337 100%);
+            padding: 20px;
+            color: #fff;
+        }
+
+        .banner-content {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .banner-arrow {
+            font-size: 20px;
+        }
+
+        .banner h1 {
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        .banner p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        .main-content {
+            padding: 24px 16px 40px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .card {
+            background-color: #fff;
+            border-radius: 16px;
+            padding: 24px;
+            max-width: 420px;
+            width: 100%;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .intro-text {
+            font-weight: 600;
+            margin-bottom: 16px;
+            font-size: 15px;
+        }
+
+        /* VIDEO STORY */
+        .video-container {
+            width: 100%;
+            aspect-ratio: 9 / 16;
+            background-color: #000;
+            border-radius: 14px;
+            overflow: hidden;
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        .video-container video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* BOTÃO */
+        .cta-btn {
+            display: none;
+            margin: 20px auto;
+            width: 100%;
+            padding: 14px;
+            background: #ee4d2d;
+            color: #fff;
+            border: none;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        /* FEEDBACKS */
+        .feedback-title {
+            font-weight: 600;
+            margin-bottom: 12px;
+            font-size: 15px;
+        }
+
+        .feedback {
+            display: flex;
+            gap: 10px;
+            background: #f9fafb;
+            border-radius: 12px;
+            padding: 12px;
+            margin-bottom: 12px;
+        }
+
+        .feedback img {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .feedback-content {
+            flex: 1;
+        }
+
+        .feedback-content strong {
+            display: block;
+            font-size: 14px;
+        }
+
+        .stars {
+            color: #fbbf24;
+            font-size: 14px;
+            margin: 2px 0;
+        }
+
+        .feedback-content span {
+            font-size: 13.5px;
+            color: #374151;
+            line-height: 1.4;
+        }
+
+        <style>.video-container {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 9 / 16;
+            background: black;
+            border-radius: 14px;
+            overflow: hidden;
+        }
+
+        video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .video-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.6);
+            color: #fff;
+            font-size: 18px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+
+        <style>.cta-btn {
+            display: none;
+            margin: 20px auto 0;
+            width: 100%;
+            padding: 14px;
+            background: #ee4d2d;
+            color: #fff;
+            border: none;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+    </style>
+
+    </style>
+
+    </style>
+
+    </style>
+</head>
+
+<body>
+
+    <div class="banner">
+        <div class="banner-content">
+            <span class="banner-arrow">›</span>
+            <div>
+                <h1>Tutorial Entregador Oficial Shopee</h1>
+                <p>Shopee</p>
+            </div>
+        </div>
+    </div>
+
+    <main class="main-content">
+        <div class="card">
+
+            <p class="intro-text">
+                Veja como pessoas comuns estão faturando até R$500 por dia como entregadores Shopee.
+            </p>
+
+            <!-- VIDEO -->
+            <div class="video-container">
+                <video id="meuVideo" src="images/vslshopee.mp4" playsinline></video>
+
+                <div class="video-overlay" onclick="playVideo()">
+                    ▶ Toque para assistir
+                </div>
+            </div>
+
+            <button id="btnProsseguir" class="cta-btn"
+                onclick="window.location.href='status-cadastro.html'+ (typeof getUtmQuery === 'function' ? getUtmQuery() : window.location.search)">
+                Torne-se Entregador Oficial
+            </button>
+
+
+            <!-- FEEDBACKS -->
+            <p class="feedback-title">Avaliações de entregadores:</p>
+
+            <div class="feedback">
+                <img src="https://randomuser.me/api/portraits/men/32.jpg">
+                <div class="feedback-content">
+                    <strong>Lucas M. – SP</strong>
+                    <div class="stars">★★★★★</div>
+                    <span>Faço entre R$300 e R$450 por dia. Melhor decisão que tomei.</span>
+                </div>
+            </div>
+
+            <div class="feedback">
+                <img src="https://randomuser.me/api/portraits/women/44.jpg">
+                <div class="feedback-content">
+                    <strong>Renata S. – RJ</strong>
+                    <div class="stars">★★★★★</div>
+                    <span>Trabalho nos meus horários e recebo certinho toda semana.</span>
+                </div>
+            </div>
+
+            <div class="feedback">
+                <img src="https://randomuser.me/api/portraits/men/65.jpg">
+                <div class="feedback-content">
+                    <strong>Anderson P. – MG</strong>
+                    <div class="stars">★★★★★</div>
+                    <span>Com a moto consigo faturar até R$500 por dia fácil.</span>
+                </div>
+            </div>
+
+            <div class="feedback">
+                <img src="https://randomuser.me/api/portraits/women/29.jpg">
+                <div class="feedback-content">
+                    <strong>Juliana F. – PR</strong>
+                    <div class="stars">★★★★★</div>
+                    <span>Renda extra que virou renda principal.</span>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script>
+        const video = document.getElementById("storyVideo");
+        const btn = document.getElementById("ctaBtn");
+
+        video.addEventListener("timeupdate", () => {
+            if (video.currentTime >= 20) {
+                btn.style.display = "block";
+            }
+        });
+    </script>
+    <script>
+        function playVideo() {
+            const video = document.getElementById("meuVideo");
+            const overlay = document.querySelector(".video-overlay");
+
+            if (video) {
+                video.play(); // SOM liberado pela interação
+                if (overlay) overlay.style.display = "none";
+            }
+        }
+
+        // Impede pausar
+        document.addEventListener("DOMContentLoaded", () => {
+            const video = document.getElementById("meuVideo");
+
+            video.addEventListener("pause", () => {
+                video.play();
+            });
+
+            // Segurança extra
+            setInterval(() => {
+                if (video.paused) {
+                    video.play();
+                }
+            }, 500);
+        });
+    </script>
+    <script>
+        let tempoAssistido = 0;
+        let liberado = false;
+
+        function playVideo() {
+            const video = document.getElementById("meuVideo");
+            const overlay = document.querySelector(".video-overlay");
+
+            video.play();
+            overlay.style.display = "none";
+
+            // Inicia contagem de tempo assistido
+            const contador = setInterval(() => {
+                if (!video.paused) {
+                    tempoAssistido++;
+                }
+
+                if (tempoAssistido >= 20 && !liberado) {
+                    liberado = true;
+                    clearInterval(contador);
+                    document.getElementById("btnProsseguir").style.display = "block";
+                }
+            }, 1000);
+        }
+
+        // Anti-pause
+        document.addEventListener("DOMContentLoaded", () => {
+            const video = document.getElementById("meuVideo");
+
+            video.addEventListener("pause", () => {
+                video.play();
+            });
+        });
+    </script>
+
+
+
+</body>
+
+</html>
